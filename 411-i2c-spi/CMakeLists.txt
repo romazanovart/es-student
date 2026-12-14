@@ -7,8 +7,9 @@ include(pico_sdk_import.cmake)
 project(411_i2c_spi)
 pico_sdk_init()
 
-add_compile_options(-Wall)
-add_subdirectory(../libs ${CMAKE_BINARY_DIR}/libs)
+add_compile_options(-Wall -Wextra)
+add_compile_definitions(PICO_STDIO_USB_STDOUT_TIMEOUT_US=10000)
+add_subdirectory(../libs/stdio-text-protocol stdio-text-protocol)
 
 add_library(platform STATIC platform/platform.c)
 target_include_directories(platform PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
@@ -16,6 +17,7 @@ target_link_libraries(platform PRIVATE
     pico_stdlib
     hardware_i2c
     hardware_spi
+    pico_i2c_slave
     pico_multicore
 )
 

@@ -1,6 +1,6 @@
 #include "api/api.h"
-#include "slave/slave.h"
 #include "platform/platform.h"
+#include "logic/slave/slave.h"
 #include "stdio-text-protocol/stdio-text-protocol.h"
 
 #include <stddef.h>
@@ -18,8 +18,8 @@ static void slave_core(void)
 int main(void)
 {
     platform_master_init();
-    stdio_text_protocol_init();
     platform_start_core1(slave_core);
+    stdio_text_protocol_init();
 
     while (1)
     {

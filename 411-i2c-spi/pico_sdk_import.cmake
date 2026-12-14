@@ -64,7 +64,7 @@ if (NOT PICO_SDK_PATH)
         endif ()
         FetchContent_Declare(
                 pico_sdk
-                GIT_REPOSITORY https:
+                GIT_REPOSITORY https://github.com/raspberrypi/pico-sdk
                 GIT_TAG ${PICO_SDK_FETCH_FROM_GIT_TAG}
         )
 
@@ -75,7 +75,7 @@ if (NOT PICO_SDK_PATH)
                 FetchContent_Populate(
                         pico_sdk
                         QUIET
-                        GIT_REPOSITORY https:
+                        GIT_REPOSITORY https://github.com/raspberrypi/pico-sdk
                         GIT_TAG ${PICO_SDK_FETCH_FROM_GIT_TAG}
                         GIT_SUBMODULES_RECURSE FALSE
 
@@ -87,7 +87,7 @@ if (NOT PICO_SDK_PATH)
                 FetchContent_Populate(
                         pico_sdk
                         QUIET
-                        GIT_REPOSITORY https:
+                        GIT_REPOSITORY https://github.com/raspberrypi/pico-sdk
                         GIT_TAG ${PICO_SDK_FETCH_FROM_GIT_TAG}
 
                         SOURCE_DIR ${FETCHCONTENT_BASE_DIR}/pico_sdk-src
