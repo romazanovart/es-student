@@ -1,0 +1,68 @@
+задание: 3.3.2
+проект: 331-uart
+устройство: 2e8a:000a
+серийный номер: E663682593365138
+порт: COM6
+начало: 2026-12-03T16:20:36
+   0.000 --> 
+   0.500 --> help
+   0.500 <-- help
+   0.500 <-- help             list of commands
+   0.500 <-- info             device passport
+   0.500 <-- uptime           time since reset
+   0.500 <-- profiling        profiling results for all stopwatches
+   0.500 <-- profiling_reset  reset profiling stopwatches
+   0.500 <-- led_enable       turn on led
+   0.500 <-- led_disable      turn off led
+   0.500 <-- led_blink        blink led
+   0.500 <-- led_period       set blink period: led_period <period_ms>
+   0.500 <-- button           button status and press count
+   0.500 <-- pi_start         start pi calculation: pi_start [terms]
+   0.500 <-- pi               get pi calculation status or result
+   0.500 <-- edge             rise and fall of the RC line: edge pp|od
+   0.500 <-- loop             UART0 loopback: loop internal|pins
+   0.500 <-- echo             text through UART0 and back: echo <text>
+   0.500 <-- link             text from UART0 to UART1 and back: link <text>
+   0.500 <-- baud_shift       shift UART1 baud rate: baud_shift <percent>
+   0.500 <-- text             32 characters from UART1 to UART0
+   0.500 <-- parity           parity of UART0 and UART1: parity <rx> <tx>
+   0.515 <-- block            64 bytes from UART1 to UART0: block irq|poll
+   0.562 <-- scope            UART0 line on ADC: scope <baud> <text>
+   1.500 --> info
+   1.562 <-- info
+   1.562 <-- name: es-uart
+   1.562 <-- version: 1.2.0
+   1.562 <-- project: 331-uart
+   1.562 <-- repo: https://github.com/anahitkhachoyan/es-student
+   1.562 <-- board: pico
+   1.562 <-- serial: E663682593365138
+   1.562 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   1.562 <-- pico-sdk: 2.3.0
+   2.531 --> loop internal
+   2.593 <-- loop internal
+   2.593 <-- loop: internal
+   3.078 --> echo ping
+   3.140 <-- echo ping
+   3.140 <-- rx: ping err: none
+   3.578 --> echo 0123456789ABCDEFGHIJKLMNOPQRSTUV
+   3.640 <-- echo 0123456789ABCDEFGHIJKLMNOPQRSTUV
+   3.640 <-- rx: 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+   4.140 --> loop pins
+   4.187 <-- loop pins
+   4.187 <-- loop: pins
+   4.640 --> echo ping
+   4.703 <-- echo ping
+   4.703 <-- rx: ping err: none
+   5.140 --> echo 0123456789ABCDEFGHIJKLMNOPQRSTUV
+   5.203 <-- echo 0123456789ABCDEFGHIJKLMNOPQRSTUV
+   5.203 <-- rx: 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+   5.656 --> echo 0123456789ABCDEFGHIJKLMNOPQRSTUVW
+   5.718 <-- echo 0123456789ABCDEFGHIJKLMNOPQRSTUVW
+   5.718 <-- error: text longer than 32
+   6.171 --> echo
+   6.234 <-- echo
+   6.234 <-- error: usage echo <text>
+   6.687 --> loop xx
+   6.750 <-- loop xx
+   6.750 <-- error: usage loop internal|pins
+итог: отправлено кадров 12, принято строк 49
