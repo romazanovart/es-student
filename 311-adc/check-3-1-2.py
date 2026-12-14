@@ -13,6 +13,7 @@ LOG_NAME = "device-3-1-2.log"
 BACKSPACE = "\x7f"
 STEPS = [
     ("\r", 0.5),
+    ("help\r", 1),
     ("info\r", 1),
     ("get_temp\r", 1),
     ("get_temp\r", 1),
